@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+         h1~p{
+            color: blue;
+        }
+        h1+p{
+            color: brown;
+        }
+       a{
+        font-size: large;
+    text-decoration: none;
+    color: brown;
+}
+a:hover{
+    background-color: black;
+    color: bisque;
+}
+a::before{
+    content: "✔";
+}
+button{
+    color: brown;
+    background-color: black;
+}
+button::before{
+    content: "😜";
+}
+button:hover{
+    background-color: white;
+}
+    </style>
+</head>
+<body>
+    <h1>this is heading</h1>
+    <p>para1</p>
+    <p>para2</p>
+    <p>para3</p>
+    <p>para4</p>
+    <p>para5</p>
+    <h1>selectors</h1>
+    <hr>
+    <a href="https://www.facebook.com">Click here</a>
+    <button>Saniya</button>
+</body>
+</html>
